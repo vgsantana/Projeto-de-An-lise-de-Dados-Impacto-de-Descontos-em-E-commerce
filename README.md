@@ -94,7 +94,7 @@ Principais descobertas:
 * Segmento Premium apresenta pior desempenho mesmo com descontos similares
 
 ### 6️⃣ Visualização de Dados
-
+Link do DashBoard: https://lookerstudio.google.com/u/0/reporting/403836c3-f053-4e69-a7dc-5b1230004d1e/page/p_poykbqa4zd/edit
 ## 📊 Estrutura do Dashboard
 
 ### Página 1 – Visão Geral
